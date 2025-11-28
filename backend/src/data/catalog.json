@@ -1,0 +1,463 @@
+[
+    {
+        "id": "p_1",
+        "name": "Margherita Pizza",
+        "category": "Prepared Food",
+        "price": 12.99,
+        "unit": "large",
+        "tags": [
+            "pizza",
+            "vegetarian",
+            "italian",
+            "popular"
+        ]
+    },
+    {
+        "id": "p_2",
+        "name": "KFC Original Recipe Chicken",
+        "category": "Prepared Food",
+        "price": 15.99,
+        "unit": "8-piece bucket",
+        "tags": [
+            "chicken",
+            "fried",
+            "fast-food",
+            "kfc"
+        ]
+    },
+    {
+        "id": "p_3",
+        "name": "Big Mac Meal",
+        "category": "Prepared Food",
+        "price": 9.99,
+        "unit": "meal",
+        "tags": [
+            "burger",
+            "mcdonalds",
+            "fast-food",
+            "classic"
+        ]
+    },
+    {
+        "id": "p_4",
+        "name": "Pepperoni Pizza",
+        "category": "Prepared Food",
+        "price": 14.99,
+        "unit": "large",
+        "tags": [
+            "pizza",
+            "pepperoni",
+            "meat",
+            "popular"
+        ]
+    },
+    {
+        "id": "p_5",
+        "name": "Chicken Burger Combo",
+        "category": "Prepared Food",
+        "price": 11.99,
+        "unit": "combo",
+        "tags": [
+            "burger",
+            "chicken",
+            "fast-food",
+            "combo"
+        ]
+    },
+    {
+        "id": "p_6",
+        "name": "Fish and Chips",
+        "category": "Prepared Food",
+        "price": 13.99,
+        "unit": "plate",
+        "tags": [
+            "fish",
+            "chips",
+            "fried",
+            "british"
+        ]
+    },
+    {
+        "id": "p_7",
+        "name": "Chicken Wings",
+        "category": "Prepared Food",
+        "price": 10.99,
+        "unit": "12-piece",
+        "tags": [
+            "chicken",
+            "wings",
+            "spicy",
+            "appetizer"
+        ]
+    },
+    {
+        "id": "p_8",
+        "name": "Subway Club Sandwich",
+        "category": "Prepared Food",
+        "price": 8.99,
+        "unit": "footlong",
+        "tags": [
+            "sandwich",
+            "subway",
+            "healthy",
+            "fresh"
+        ]
+    },
+    {
+        "id": "i_1",
+        "name": "Jasmine Rice",
+        "category": "Groceries",
+        "price": 2.50,
+        "unit": "bag",
+        "tags": [
+            "grain",
+            "rice"
+        ]
+    },
+    {
+        "id": "i_2",
+        "name": "Green Curry Paste",
+        "category": "Groceries",
+        "price": 3.00,
+        "unit": "jar",
+        "tags": [
+            "sauce",
+            "thai"
+        ]
+    },
+    {
+        "id": "i_3",
+        "name": "Coconut Milk",
+        "category": "Groceries",
+        "price": 2.00,
+        "unit": "can",
+        "tags": [
+            "dairy-free",
+            "thai"
+        ]
+    },
+    {
+        "id": "i_4",
+        "name": "Chicken Thigh",
+        "category": "Groceries",
+        "price": 5.00,
+        "unit": "pack",
+        "tags": [
+            "meat",
+            "chicken"
+        ]
+    },
+    {
+        "id": "i_5",
+        "name": "Thai Basil",
+        "category": "Groceries",
+        "price": 1.50,
+        "unit": "bunch",
+        "tags": [
+            "herb",
+            "thai"
+        ]
+    },
+    {
+        "id": "i_6",
+        "name": "Bell Peppers",
+        "category": "Groceries",
+        "price": 1.00,
+        "unit": "each",
+        "tags": [
+            "vegetable"
+        ]
+    },
+    {
+        "id": "i_7",
+        "name": "Fish Sauce",
+        "category": "Groceries",
+        "price": 3.50,
+        "unit": "bottle",
+        "tags": [
+            "sauce",
+            "thai"
+        ]
+    },
+    {
+        "id": "i_8",
+        "name": "Short Grain Rice",
+        "category": "Groceries",
+        "price": 2.50,
+        "unit": "bag",
+        "tags": [
+            "grain",
+            "rice"
+        ]
+    },
+    {
+        "id": "i_9",
+        "name": "Beef Bulgogi",
+        "category": "Groceries",
+        "price": 8.00,
+        "unit": "pack",
+        "tags": [
+            "meat",
+            "beef",
+            "korean"
+        ]
+    },
+    {
+        "id": "i_10",
+        "name": "Shiitake Mushrooms",
+        "category": "Groceries",
+        "price": 3.00,
+        "unit": "pack",
+        "tags": [
+            "vegetable",
+            "mushroom"
+        ]
+    },
+    {
+        "id": "i_11",
+        "name": "Bean Sprouts",
+        "category": "Groceries",
+        "price": 1.00,
+        "unit": "bag",
+        "tags": [
+            "vegetable"
+        ]
+    },
+    {
+        "id": "i_12",
+        "name": "Spinach",
+        "category": "Groceries",
+        "price": 2.00,
+        "unit": "bunch",
+        "tags": [
+            "vegetable",
+            "greens"
+        ]
+    },
+    {
+        "id": "i_13",
+        "name": "Carrots",
+        "category": "Groceries",
+        "price": 1.50,
+        "unit": "bunch",
+        "tags": [
+            "vegetable"
+        ]
+    },
+    {
+        "id": "i_14",
+        "name": "Gochujang",
+        "category": "Groceries",
+        "price": 4.00,
+        "unit": "tub",
+        "tags": [
+            "sauce",
+            "korean",
+            "spicy"
+        ]
+    },
+    {
+        "id": "i_15",
+        "name": "Sesame Oil",
+        "category": "Groceries",
+        "price": 5.00,
+        "unit": "bottle",
+        "tags": [
+            "oil",
+            "asian"
+        ]
+    },
+    {
+        "id": "i_16",
+        "name": "Eggs",
+        "category": "Groceries",
+        "price": 4.00,
+        "unit": "dozen",
+        "tags": [
+            "protein",
+            "dairy"
+        ]
+    },
+    {
+        "id": "i_17",
+        "name": "Basmati Rice",
+        "category": "Groceries",
+        "price": 3.00,
+        "unit": "bag",
+        "tags": [
+            "grain",
+            "rice"
+        ]
+    },
+    {
+        "id": "i_18",
+        "name": "Chicken Breast",
+        "category": "Groceries",
+        "price": 6.00,
+        "unit": "pack",
+        "tags": [
+            "meat",
+            "chicken"
+        ]
+    },
+    {
+        "id": "i_19",
+        "name": "Heavy Cream",
+        "category": "Groceries",
+        "price": 3.50,
+        "unit": "carton",
+        "tags": [
+            "dairy"
+        ]
+    },
+    {
+        "id": "i_20",
+        "name": "Tomato Sauce",
+        "category": "Groceries",
+        "price": 2.00,
+        "unit": "can",
+        "tags": [
+            "sauce"
+        ]
+    },
+    {
+        "id": "i_21",
+        "name": "Garam Masala",
+        "category": "Groceries",
+        "price": 4.00,
+        "unit": "jar",
+        "tags": [
+            "spice",
+            "indian"
+        ]
+    },
+    {
+        "id": "i_22",
+        "name": "Turmeric",
+        "category": "Groceries",
+        "price": 3.00,
+        "unit": "jar",
+        "tags": [
+            "spice"
+        ]
+    },
+    {
+        "id": "i_23",
+        "name": "Ginger",
+        "category": "Groceries",
+        "price": 1.00,
+        "unit": "root",
+        "tags": [
+            "vegetable",
+            "spice"
+        ]
+    },
+    {
+        "id": "i_24",
+        "name": "Garlic",
+        "category": "Groceries",
+        "price": 0.50,
+        "unit": "bulb",
+        "tags": [
+            "vegetable",
+            "spice"
+        ]
+    },
+    {
+        "id": "i_25",
+        "name": "Butter",
+        "category": "Groceries",
+        "price": 4.50,
+        "unit": "block",
+        "tags": [
+            "dairy"
+        ]
+    },
+    {
+        "id": "i_26",
+        "name": "Ramen Noodles",
+        "category": "Groceries",
+        "price": 1.50,
+        "unit": "pack",
+        "tags": [
+            "noodle",
+            "japanese"
+        ]
+    },
+    {
+        "id": "i_27",
+        "name": "Miso Paste",
+        "category": "Groceries",
+        "price": 4.00,
+        "unit": "tub",
+        "tags": [
+            "sauce",
+            "japanese"
+        ]
+    },
+    {
+        "id": "i_28",
+        "name": "Chili Oil",
+        "category": "Groceries",
+        "price": 3.00,
+        "unit": "jar",
+        "tags": [
+            "sauce",
+            "spicy"
+        ]
+    },
+    {
+        "id": "i_29",
+        "name": "Soft Boiled Eggs",
+        "category": "Groceries",
+        "price": 2.00,
+        "unit": "pack",
+        "tags": [
+            "protein",
+            "prepared"
+        ]
+    },
+    {
+        "id": "i_30",
+        "name": "Green Onions",
+        "category": "Groceries",
+        "price": 1.00,
+        "unit": "bunch",
+        "tags": [
+            "vegetable"
+        ]
+    },
+    {
+        "id": "i_31",
+        "name": "Nori Seaweed",
+        "category": "Groceries",
+        "price": 2.50,
+        "unit": "pack",
+        "tags": [
+            "seaweed",
+            "japanese"
+        ]
+    },
+    {
+        "id": "i_32",
+        "name": "Corn",
+        "category": "Groceries",
+        "price": 1.00,
+        "unit": "can",
+        "tags": [
+            "vegetable"
+        ]
+    },
+    {
+        "id": "i_33",
+        "name": "Pork Chashu",
+        "category": "Groceries",
+        "price": 7.00,
+        "unit": "pack",
+        "tags": [
+            "meat",
+            "pork",
+            "japanese"
+        ]
+    }
+]

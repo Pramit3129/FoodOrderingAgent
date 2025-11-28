@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import type { AppConfig } from '@/app-config';
 import { ChatTranscript } from '@/components/app/chat-transcript';
+import { FoodMenuDisplay } from '@/components/app/food-menu-display';
 import { PreConnectMessage } from '@/components/app/preconnect-message';
 import { TileLayout } from '@/components/app/tile-layout';
 import {
@@ -91,7 +92,7 @@ export const SessionView = ({
   }, [messages]);
 
   return (
-    <section className="bg-background relative z-10 h-full w-full overflow-hidden" {...props}>
+    <section className="bg-background restaurant-pattern relative z-10 min-h-screen w-full overflow-hidden" {...props}>
       {/* Chat Transcript */}
       <div
         className={cn(
@@ -108,6 +109,13 @@ export const SessionView = ({
           />
         </ScrollArea>
       </div>
+
+      {/* Food Menu Display */}
+      {!chatOpen && (
+        <div className="fixed inset-0 flex items-center justify-center p-4 pointer-events-none">
+          <FoodMenuDisplay className="pointer-events-auto max-w-md w-full" />
+        </div>
+      )}
 
       {/* Tile Layout */}
       <TileLayout chatOpen={chatOpen} />

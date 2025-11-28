@@ -20,20 +20,20 @@ export interface AppConfig {
 }
 
 export const APP_CONFIG_DEFAULTS: AppConfig = {
-  companyName: 'LiveKit',
-  pageTitle: 'LiveKit Voice Agent',
-  pageDescription: 'A voice agent built with LiveKit',
+  companyName: 'FoodieBot',
+  pageTitle: 'FoodieBot - AI Food Ordering Assistant',
+  pageDescription: 'Order delicious food with your AI voice assistant. Just tell me what you\'re craving!',
 
   supportsChatInput: true,
-  supportsVideoInput: true,
-  supportsScreenShare: true,
+  supportsVideoInput: false,
+  supportsScreenShare: false,
   isPreConnectBufferEnabled: true,
 
   logo: '/lk-logo.svg',
-  accent: '#002cf2',
+  accent: '#ff6b35',
   logoDark: '/lk-logo-dark.svg',
-  accentDark: '#1fd5f9',
-  startButtonText: 'Start call',
+  accentDark: '#ff8c5a',
+  startButtonText: 'Start Ordering',
 
   // for LiveKit Cloud Sandbox
   sandboxId: undefined,

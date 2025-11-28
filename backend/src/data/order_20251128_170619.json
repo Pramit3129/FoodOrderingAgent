@@ -1,0 +1,61 @@
+{
+  "timestamp": "2025-11-28T17:06:19.130093",
+  "items": [
+    {
+      "name": "Margherita Pizza",
+      "quantity": 1,
+      "price": 12.99,
+      "subtotal": 12.99
+    },
+    {
+      "name": "Ramen Noodles",
+      "quantity": 1,
+      "price": 1.5,
+      "subtotal": 1.5
+    },
+    {
+      "name": "Miso Paste",
+      "quantity": 1,
+      "price": 4.0,
+      "subtotal": 4.0
+    },
+    {
+      "name": "Chili Oil",
+      "quantity": 1,
+      "price": 3.0,
+      "subtotal": 3.0
+    },
+    {
+      "name": "Soft Boiled Eggs",
+      "quantity": 1,
+      "price": 2.0,
+      "subtotal": 2.0
+    },
+    {
+      "name": "Green Onions",
+      "quantity": 1,
+      "price": 1.0,
+      "subtotal": 1.0
+    },
+    {
+      "name": "Nori Seaweed",
+      "quantity": 1,
+      "price": 2.5,
+      "subtotal": 2.5
+    },
+    {
+      "name": "Corn",
+      "quantity": 1,
+      "price": 1.0,
+      "subtotal": 1.0
+    },
+    {
+      "name": "Pork Chashu",
+      "quantity": 1,
+      "price": 7.0,
+      "subtotal": 7.0
+    }
+  ],
+  "total": 34.99,
+  "status": "placed"
+}

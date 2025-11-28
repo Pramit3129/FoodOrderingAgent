@@ -103,6 +103,34 @@ export function AgentControlBar({
         />
       )}
 
+      {/* Quick Food Actions */}
+      <div className="flex gap-2 mb-3 flex-wrap">
+        <button
+          onClick={() => handleSendMessage("I want pizza")}
+          className="px-3 py-1 text-xs bg-primary/10 text-primary rounded-full border border-primary/20 hover:bg-primary/20 transition-colors"
+        >
+          🍕 Pizza
+        </button>
+        <button
+          onClick={() => handleSendMessage("Show me burgers")}
+          className="px-3 py-1 text-xs bg-primary/10 text-primary rounded-full border border-primary/20 hover:bg-primary/20 transition-colors"
+        >
+          🍔 Burgers
+        </button>
+        <button
+          onClick={() => handleSendMessage("I'm craving ramen")}
+          className="px-3 py-1 text-xs bg-primary/10 text-primary rounded-full border border-primary/20 hover:bg-primary/20 transition-colors"
+        >
+          🍜 Ramen
+        </button>
+        <button
+          onClick={() => handleSendMessage("What's for dinner?")}
+          className="px-3 py-1 text-xs bg-secondary/50 text-foreground rounded-full border border-border hover:bg-secondary/70 transition-colors"
+        >
+          🤔 Surprise me
+        </button>
+      </div>
+
       <div className="flex gap-1">
         <div className="flex grow gap-1">
           {/* Toggle Microphone */}
@@ -169,8 +197,8 @@ export function AgentControlBar({
             className="font-mono"
           >
             <PhoneDisconnectIcon weight="bold" />
-            <span className="hidden md:inline">END CALL</span>
-            <span className="inline md:hidden">END</span>
+            <span className="hidden md:inline">FINISH ORDER</span>
+            <span className="inline md:hidden">DONE</span>
           </Button>
         )}
       </div>

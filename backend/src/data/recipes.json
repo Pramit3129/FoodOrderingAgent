@@ -1,0 +1,43 @@
+{
+    "thai green curry": [
+        "Jasmine Rice",
+        "Green Curry Paste",
+        "Coconut Milk",
+        "Chicken Thigh",
+        "Thai Basil",
+        "Bell Peppers",
+        "Fish Sauce"
+    ],
+    "korean bibimbap": [
+        "Short Grain Rice",
+        "Beef Bulgogi",
+        "Shiitake Mushrooms",
+        "Bean Sprouts",
+        "Spinach",
+        "Carrots",
+        "Gochujang",
+        "Sesame Oil",
+        "Eggs"
+    ],
+    "indian butter chicken": [
+        "Basmati Rice",
+        "Chicken Breast",
+        "Heavy Cream",
+        "Tomato Sauce",
+        "Garam Masala",
+        "Turmeric",
+        "Ginger",
+        "Garlic",
+        "Butter"
+    ],
+    "spicy ramen": [
+        "Ramen Noodles",
+        "Miso Paste",
+        "Chili Oil",
+        "Soft Boiled Eggs",
+        "Green Onions",
+        "Nori Seaweed",
+        "Corn",
+        "Pork Chashu"
+    ]
+}
